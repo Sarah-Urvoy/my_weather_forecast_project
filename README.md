@@ -7,13 +7,13 @@
 ---
 
 ## 1. Introduction
-[cite_start]The goal of this project is to build an automated, scalable data pipeline in the cloud to predict future temperature values based on historical weather measurements. [cite_start]First, raw meteorological data is collected from an external REST API. [cite_start]Then, features are prepared and scaled, and a machine learning model is trained. [cite_start]Finally, prediction quality is evaluated against a statistical moving average baseline.
+The goal of this project is to build an automated, scalable data pipeline in the cloud to predict future temperature values based on historical weather measurements. First, raw meteorological data is collected from an external REST API. Then, features are prepared and scaled, and a machine learning model is trained. Finally, prediction quality is evaluated against a statistical moving average baseline.
 
 ---
 
 ## 2. Proposed System Architecture
 
-[cite_start]To handle growing weather datasets smoothly, the architecture decouples ingestion, storage, and processing tasks using managed cloud services.
+To handle growing weather datasets smoothly, the architecture decouples ingestion, storage, and processing tasks using managed cloud services.
 
 ![System Pipeline](pipelineDiagram.jpg)
 
